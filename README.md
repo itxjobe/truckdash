@@ -99,6 +99,8 @@ values, but sends no climate, seat or touch commands to the truck. See
 [Adapting to another unit or vehicle](docs/how-it-works.md#adapting-to-another-unit-or-vehicle) to
 enable them for yours (`UnitCheck.kt`).
 
+**Upgrading from an older build:** the app id changed from the old package name to `com.itxjobe.truckdash`, so Android treats it as a new app. Uninstall the old build first (`adb uninstall` with the old package id, or remove it in the unit's app settings), install this one, then set it as the home app again.
+
 **Undo:** `scripts/dev.sh uninstall` (or `adb uninstall com.itxjobe.truckdash`). Home falls back to the
 stock launcher. The dash changes nothing else on the unit except the vendor auto-start slot, which
 it points at itself; pick another app there in the vendor settings, or leave it, since an
