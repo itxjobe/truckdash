@@ -1,5 +1,7 @@
 # TruckDash
 
+![License: MIT](https://img.shields.io/badge/license-MIT-blue) ![Android 13](https://img.shields.io/badge/Android-13-3DDC84) ![Kotlin](https://img.shields.io/badge/Kotlin-no%20extra%20deps-7F52FF) ![Status: tested on one unit](https://img.shields.io/badge/status-tested%20on%20one%20unit-orange)
+
 A replacement home screen for the GT6-CAR / ZXW (Choiceway) tall-screen Android head units sold for
 Chevy Silverado and GMC Sierra trucks. It replaces the stock "Console" app with a clean dash:
 the factory GM radio picture (CarPlay, Android Auto, or the GM menus) in a framed window, a clock, live
@@ -38,6 +40,12 @@ climate one tap away with live values, and is the screen you get every time the 
   back when you shift out.
 - **Own Home and Apps bar.** The system bar is hidden on the dash; the grid button opens the normal
   app list.
+
+## Status
+
+Working, and in daily use on one truck. It has only been tested on the unit listed below, so treat
+it as a reference for how these head units work rather than a plug-and-play install for every
+GT6-CAR / ZXW unit. Reports from other units and trucks are welcome as issues.
 
 ## Tested hardware
 
@@ -138,3 +146,7 @@ but the lower target keeps the vendor broadcasts and provider access simple).
 MIT, see [LICENSE](LICENSE). Not affiliated with or endorsed by GM, Chevrolet, GMC, Apple, Google,
 ZXW or Choiceway. Apple CarPlay, Android Auto, Silverado and Sierra are trademarks of their owners;
 names are used only to say what this works with.
+
+## Follow along
+
+Built and maintained by [itxjobe](https://github.com/itxjobe). Build notes and updates on [@jobe_io on X](https://x.com/jobe_io).
